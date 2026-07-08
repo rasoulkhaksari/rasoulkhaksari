@@ -1,73 +1,67 @@
 ### Hi, I'm Rasoul
-[🔷 Linkedin Profile](https://www.linkedin.com/in/rasoulkhaksari)
+[🔗 Linkedin Profile](https://www.linkedin.com/in/rasoulkhaksari)
 <br>
-Senior Software Engineer with experienced in all aspects of the software development life-cycle and end-to-end project management, from concept through to development and delivery.<br>
-Hands-on experience to different Programming paradigms such as Object-oriented, Functional, Defensive, Reactive, Concurrent,
-Microservices, Test Driven, Domain Driven, Event Driven.<br>
-Motivated data scientist. Passionate about building models that fix problems. Relevant skills include machine learning, data mining, programming.
+Full Stack Web Developer with 10+ years of experience designing, developing, and delivering scalable web applications that improve business efficiency and user experience. Experienced across the full development lifecycle, from requirements and architecture to deployment and maintenance.
 
----
-
-## Tools & Technologies
+### Tools & Technologies
+<div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;">
 <img src="asset/python.png" alt="python" width="72">
-<img src="asset/nodejs.png" alt="python" width="72">
+<img src="asset/nodejs.png" alt="nodejs" width="72">
+<img src="asset/golang.png" alt="golang" width="72">
+<img src="asset/java.png" alt="java" width="72">
+<img src="asset/vscode.png" alt="vscode" width="72">
+<img src="asset/linux.png" alt="linux" width="72">
+<img src="asset/git.png" alt="git" width="72">
+<img src="asset/postgres.png" alt="postgres" width="72">
+<img src="asset/redis.png" alt="redis" width="72">
+<img src="asset/kube.png" alt="kube" width="72">
+<img src="asset/docker.png" alt="docker" width="72">
+<img src="asset/kafka.png" alt="kafka" width="72">
+<img src="asset/AWS.png" alt="AWS" width="72">
+<img src="asset/pandas.png" alt="pandas" width="72">
+<img src="asset/pytorch.png" alt="pytorch" width="72">
+<img src="asset/claude.png" alt="claude" width="72">
+<img src="asset/keycloak.png" alt="keycloak" width="72">
+<img src="asset/jenkins.png" alt="jenkins" width="72">
+<img src="asset/argocd.png" alt="argocd" width="72">
+<img src="asset/nextjs.png" alt="nextjs" width="72">
+<img src="asset/tailwind.png" alt="tailwind" width="72">
+<img src="asset/elastic.png" alt="elasticsearch" width="72">
+<img src="asset/bash.png" alt="bash" width="72">
+<img src="asset/prometheus.png" alt="prometheus" width="72">
+<img src="asset/react.png" alt="reactjs" width="72">
+<img src="asset/terraform.png" alt="terraform" width="72">
+<img src="asset/openapi.png" alt="openapi" width="72">
+<img src="asset/mongodb.png" alt="mongodb" width="72">
+<img src="asset/postman.png" alt="postman" width="72">
+<img src="asset/grafana.png" alt="grafana" width="72">
+<img src="asset/pinecone.png" alt="pinecone" width="72">
+</div>
 
-![python](asset/python.png)  ![nodejs](asset/nodejs.png)  ![golang](asset/golang.png)  ![java](asset/java.png)  ![vscode](asset/vscode.png)  ![linux](asset/linux.png)  ![git](asset/git.png)  ![postgres](asset/postgres.png)  ![redis](asset/redis.png)  ![kube](asset/kube.png)  ![golang](asset/docker.png)  ![jenkins](asset/jenkins.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)
 
-
-
-| | | |
-|:---:|:---:|:---:|
-| ![img1](asset/python.png) | ![img2](asset/nodejs.png) | ![img3](image3.png) |
-| *Caption 1* | *Caption 2* | *Caption 3* |
-
-
-💼 **Toolbox**
-<br>
-![python](python.png)  ![nodejs](nodejs13.png)  ![golang](go72.png)  ![java](Java10.png)  ![csharp](csharp.png)  ![vscode](vscode.png)  ![django](django.jpg)  ![linux](linux.png)  ![git](git.png)  ![postgresql](postgresql.png)  ![mongodb](mongodb2.png)  ![redis](redis2.png)  ![docker](docker.png)  ![kubernetes](Kubernetes.png)  ![kafka](kafka2.png)  ![AWS](aws2.png)  ![pandas](pandas3.png)  ![matplotlib](matplotlib.png)  ![scikitlearn](scikitlearn2.png)  ![tensorflow](tensorflow.png)  ![opencv](opencv.png) ![pytorch](pytorch.png)
 
 ---
 
 💻 **Portfolio**
 <br>
-  🔷 [**Web Page Screenshot** (Performance)](https://github.com/rasoulkhaksari/WebPage_Screenshot)  
-  🔷 [**Simple Blockchain**](https://github.com/rasoulkhaksari/Simple_Blockchain)  
-  🔷 [**Programming Algorithms**](https://github.com/rasoulkhaksari/Programming_Algorithms)  
-  🔷 [**CQRS pattern** (Software Architecture)](https://github.com/rasoulkhaksari/CQRS_pattern)  
-  🔷 [**Natural Language Processing Chatbot**](https://github.com/rasoulkhaksari/ML_ChatBot)  
-  🔷 [**Stock Price Prediction** (Time-series Analysis)](https://github.com/rasoulkhaksari/Stock_Price_Prediction)  
-  🔷 [**Twitter Sentiment Analysis** (Natural Language Processing)](https://github.com/rasoulkhaksari/Twitter_Sentiment_Analysis)  
-  🔷 [**Software Design Patterns**](https://github.com/rasoulkhaksari/Software_Design_Patterns)  
-  🔷 [**US Federal Election Data Analysis** (Data Mining)](https://github.com/rasoulkhaksari/Federal_Election_Data_Analysis)  
-  🔷 [**Machine Learning Regression**](https://github.com/rasoulkhaksari/Machine_Learning_Regression)  
-  🔷 [**Deep Learning Classification** (Image Processing, Transfer learning)](https://github.com/rasoulkhaksari/Deep_Learning_Classification)  
-  🔷 [**Web Scraping** (Asynchronous Programming and Websocket)](https://github.com/rasoulkhaksari/Async_Scrap_Websocket)  
-  🔷 [**50 Coding Challenges** (Algorithms)](https://github.com/rasoulkhaksari/50_Coding_Challenges)  
-  🔷 [**Concurrent Download Manager** (Concurrent Programming)](https://github.com/rasoulkhaksari/Concurrent_Download_Manager)  
-  🔷 [**Front-end State Management using RxJS and React Hooks** (Reactive Programming)](https://github.com/rasoulkhaksari/Frontend_State-Management_RxJS_React-Hooks)  
+  &#10148; [**Web Page Screenshot** (Performance)](https://github.com/rasoulkhaksari/WebPage_Screenshot)  
+  &#10148; [**Simple Blockchain**](https://github.com/rasoulkhaksari/Simple_Blockchain)  
+  &#10148; [**Programming Algorithms**](https://github.com/rasoulkhaksari/Programming_Algorithms)  
+  &#10148; [**CQRS pattern** (Software Architecture)](https://github.com/rasoulkhaksari/CQRS_pattern)  
+  &#10148; [**Natural Language Processing Chatbot**](https://github.com/rasoulkhaksari/ML_ChatBot)  
+  &#10148; [**Stock Price Prediction** (Time-series Analysis)](https://github.com/rasoulkhaksari/Stock_Price_Prediction)  
+  &#10148; [**Twitter Sentiment Analysis** (Natural Language Processing)](https://github.com/rasoulkhaksari/Twitter_Sentiment_Analysis)  
+  &#10148; [**Software Design Patterns**](https://github.com/rasoulkhaksari/Software_Design_Patterns)  
+  &#10148; [**US Federal Election Data Analysis** (Data Mining)](https://github.com/rasoulkhaksari/Federal_Election_Data_Analysis)  
+  &#10148; [**Machine Learning Regression**](https://github.com/rasoulkhaksari/Machine_Learning_Regression)  
+  &#10148; [**Deep Learning Classification** (Image Processing, Transfer learning)](https://github.com/rasoulkhaksari/Deep_Learning_Classification)  
+  &#10148; [**Web Scraping** (Asynchronous Programming and Websocket)](https://github.com/rasoulkhaksari/Async_Scrap_Websocket)  
+  &#10148; [**50 Coding Challenges** (Algorithms)](https://github.com/rasoulkhaksari/50_Coding_Challenges)  
+  &#10148; [**Concurrent Download Manager** (Concurrent Programming)](https://github.com/rasoulkhaksari/Concurrent_Download_Manager)  
+  &#10148; [**Front-end State Management using RxJS and React Hooks** (Reactive Programming)](https://github.com/rasoulkhaksari/Frontend_State-Management_RxJS_React-Hooks)  
   
 ---
 
 📓 **Useful Resources**
 <br>
   ▪ [**Useful Books**](https://github.com/rasoulkhaksari/Useful_Resources)  
-
-
-
-
-<!--
-<img src="toolbox.png" style="vertical-align: middle;" />**Toolbox**
-![tool box](toolbox.png) **Toolbox**
-**rasoulkhaksari/rasoulkhaksari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
