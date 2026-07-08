@@ -8,6 +8,19 @@ Motivated data scientist. Passionate about building models that fix problems. Re
 
 ---
 
+## Tools & Technologies
+<img src="asset/python.png" alt="python" width="72">
+<img src="asset/nodejs.png" alt="python" width="72">
+
+![python](asset/python.png)  ![nodejs](asset/nodejs.png)  ![golang](asset/golang.png)  ![java](asset/java.png)  ![vscode](asset/vscode.png)  ![linux](asset/linux.png)  ![git](asset/git.png)  ![postgres](asset/postgres.png)  ![redis](asset/redis.png)  ![kube](asset/kube.png)  ![golang](asset/docker.png)  ![jenkins](asset/jenkins.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)  ![golang](asset/golang.png)
+
+
+
+| | | |
+|:---:|:---:|:---:|
+| ![img1](asset/python.png) | ![img2](asset/nodejs.png) | ![img3](image3.png) |
+| *Caption 1* | *Caption 2* | *Caption 3* |
+
 
 💼 **Toolbox**
 <br>
